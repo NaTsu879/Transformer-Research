@@ -1,0 +1,9 @@
+{
+  "training_steps": 30000,
+  "batch_size": 8,
+  "learning_rate": 0.0001,
+  "mlm_probability": 0.15,
+  "max_length": 512,
+  "dataset": "wikitext/wikitext-103-raw-v1",
+  "mixed_precision": true
+}
